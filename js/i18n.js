@@ -36,18 +36,25 @@
     'The site is not configured for this custom domain.':'Il sito non è configurato per questo dominio.'
   };
   const clean=s=>String(s||'').replace(/\s+/g,' ').trim();
-  const t=value=>language==='it'?(dictionary[clean(value)]||value):value;
+  const t=value=>{
+    const key=clean(value);
+    return language==='it'&&Object.hasOwn(dictionary,key)?dictionary[key]:value;
+  };
   window.portfolioT=t;
   function translateNode(node){
     if(node.nodeType!==Node.TEXT_NODE)return;
     const original=node.nodeValue, normalized=clean(original);
-    if(!normalized||!dictionary[normalized])return;
+    const translated=t(normalized);
+    if(translated===normalized)return;
     const leading=original.match(/^\s*/)?.[0]||'',trailing=original.match(/\s*$/)?.[0]||'';
-    node.nodeValue=leading+dictionary[normalized]+trailing;
+    node.nodeValue=leading+translated+trailing;
   }
   function translateElement(el){
     for(const attr of ['aria-label','aria-description','title','alt','placeholder','content']){
-      const value=el.getAttribute?.(attr);if(value&&dictionary[clean(value)])el.setAttribute(attr,dictionary[clean(value)]);
+      const value=el.getAttribute?.(attr);
+      if(!value)continue;
+      const translated=t(value);
+      if(translated!==value)el.setAttribute(attr,translated);
     }
   }
   function apply(root){
@@ -58,18 +65,21 @@
     while(walker.nextNode())translateNode(walker.currentNode);
     if(root.querySelectorAll)root.querySelectorAll('*').forEach(translateElement);
   }
-  if(language==='it')document.documentElement.lang='it';
-  document.addEventListener('DOMContentLoaded',()=>apply(document.body));
-  const observer=new MutationObserver(records=>records.forEach(record=>{
-    if(record.type==='characterData')translateNode(record.target);
-    else record.addedNodes.forEach(apply);
-    if(record.type==='attributes'&&record.target instanceof Element)translateElement(record.target);
-  }));
-  observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','aria-description','title','alt','placeholder','content']});
+  if(language==='it'){
+    document.documentElement.lang='it';
+    apply(document.documentElement);
+    const observer=new MutationObserver(records=>records.forEach(record=>{
+      if(record.type==='characterData')translateNode(record.target);
+      else if(record.type==='attributes')translateElement(record.target);
+      else record.addedNodes.forEach(apply);
+    }));
+    observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','aria-description','title','alt','placeholder','content']});
+  }
   document.addEventListener('click',event=>{
     const button=event.target.closest('[data-set-language]');if(!button)return;
     const next=button.dataset.setLanguage==='it'?'it':'en';
-    try{localStorage.setItem('portfolio-language',next);}catch{}
+    if(next===language)return;
+    try{localStorage.setItem('portfolio-language',next);}catch{return;}
     window.location.reload();
   });
   document.querySelectorAll('[data-set-language]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.setLanguage===language)));
