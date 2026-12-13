@@ -1,4 +1,5 @@
 'use strict';
+const portfolioLanguage = window.portfolioLanguage || 'en';
 const $ = (selector, parent = document) => parent.querySelector(selector);
 const $$ = (selector, parent = document) => [...parent.querySelectorAll(selector)];
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -55,24 +56,34 @@ function media(item, label, number) {
   return `<div class="image-surface">${src ? `<img src="${escapeHTML(src)}" alt="${escapeHTML(item.alt || label)}" loading="lazy" decoding="async">` : placeholder(label,number)}</div>`;
 }
 function renderProject(project, i, collectionId='design-remakes') {
+  const localized = portfolioLanguage === 'it' ? (project.translationIt || {}) : {};
+  const projectTitle = localized.title || project.title;
+  const projectCategory = localized.category || project.category;
+  const projectConcept = localized.concept || project.concept;
+  const projectDescription = localized.description || project.description;
   const n = String(i + 1).padStart(2,'0');
   const titleId=`title-${collectionId}-${n}`, constructionId=`construction-${collectionId}-${n}`;
   const renders = [...(project.renders || [])];
   if (!renders.length) renders.push({label:'RENDER 01',caption:'Render to come'});
-  const software = (project.software || []).map(escapeHTML).join('<br>') || '—';
-  const techniques = (project.techniques || []).map(escapeHTML).join('<br>') || '—';
+  const software = (localized.software || project.software || []).map(escapeHTML).join('<br>') || '—';
+  const techniques = (localized.techniques || project.techniques || []).map(escapeHTML).join('<br>') || '—';
   const modelMessage = project.model?.message || (project.model?.demo ? 'DEMO / T-SHIRT' : project.model?.src ? 'Explore the garment in three dimensions.' : '3D VIEW COMING SOON');
-  const construction = project.construction || constructionFields.map(label => ({label, text:'To come'}));
+  const construction = (project.construction || constructionFields.map(label => ({label, text:'To come'}))).map(note => {
+    const keys={'Fit':'fit','Collar / neckline':'collar','Collar / Neckline':'collar','Pockets':'pockets','Seams & topstitching':'seams','Fabric':'fabric','Volume':'volume'};
+    const key=keys[note.label];
+    const labels=portfolioLanguage==='it'?{'Fit':'Vestibilità','Collar / neckline':'Collo e scollatura','Collar / Neckline':'Collo e scollatura','Pockets':'Tasche','Seams & topstitching':'Cuciture e impunture','Fabric':'Tessuto','Volume':'Volumi'}:{};
+    return {...note,label:labels[note.label]||note.label,text:localized.construction?.[key]||note.text};
+  });
   const preview = imageURL(project.model?.preview || viewerPreview,480);
   const article = document.createElement('article');
   article.className = `project ${project.layout === 'offset' ? 'offset' : 'wide'}`;
   article.id = project.anchor || project.id || `${collectionId}-project-${n}`;
   article.setAttribute('aria-labelledby', titleId);
-  article.innerHTML = `<header class="project-heading reveal"><span class="project-number">${n}</span><div><h3 id="${titleId}">${escapeHTML(project.title)}</h3>${project.concept ? `<p class="project-concept">${escapeHTML(project.concept)}</p>` : ''}<p class="eyebrow">${escapeHTML(project.category)}</p></div><span class="project-year">${escapeHTML(project.year)}</span></header>
-  <div class="gallery reveal" role="region" aria-roledescription="carousel" aria-label="${escapeHTML(project.title)} render gallery"><div class="gallery-track" tabindex="0" aria-label="Render slides. Use left and right arrow keys.">${renders.map((r,index) => `<figure class="gallery-slide" role="group" aria-roledescription="slide" aria-label="${index+1} of ${renders.length}">${media(r,r.label || `RENDER ${index+1}`,n)}</figure>`).join('')}</div><div class="gallery-toolbar"><span class="gallery-caption">${escapeHTML(renders[0].caption || renders[0].label)}</span><span class="gallery-count"><span class="current-slide">01</span> / ${String(renders.length).padStart(2,'0')}</span><button class="gallery-playback" aria-label="Pause automatic slideshow" title="Pause automatic slideshow"><span aria-hidden="true">Ⅱ</span></button><div class="gallery-controls"><button class="previous" aria-label="Previous render" title="Previous render"><span aria-hidden="true">←</span></button><button class="next" aria-label="Next render" title="Next render"><span aria-hidden="true">→</span></button></div></div></div>
-  <div class="project-information reveal"><p class="project-description">${escapeHTML(project.description)}</p><dl class="metadata"><dt>SOFTWARE</dt><dd>${software}</dd></dl><dl class="metadata"><dt>TECHNIQUES</dt><dd>${techniques}</dd></dl></div>
+  article.innerHTML = `<header class="project-heading reveal"><span class="project-number">${n}</span><div><h3 id="${titleId}">${escapeHTML(projectTitle)}</h3>${project.concept ? `<p class="project-concept">${escapeHTML(projectConcept)}</p>` : ''}<p class="eyebrow">${escapeHTML(projectCategory)}</p></div><span class="project-year">${escapeHTML(project.year)}</span></header>
+  <div class="gallery reveal" role="region" aria-roledescription="carousel" aria-label="${escapeHTML(projectTitle)} render gallery"><div class="gallery-track" tabindex="0" aria-label="Render slides. Use left and right arrow keys.">${renders.map((r,index) => `<figure class="gallery-slide" role="group" aria-roledescription="slide" aria-label="${index+1} of ${renders.length}">${media(r,r.label || `RENDER ${index+1}`,n)}</figure>`).join('')}</div><div class="gallery-toolbar"><span class="gallery-caption">${escapeHTML(renders[0].caption || renders[0].label)}</span><span class="gallery-count"><span class="current-slide">01</span> / ${String(renders.length).padStart(2,'0')}</span><button class="gallery-playback" aria-label="Pause automatic slideshow" title="Pause automatic slideshow"><span aria-hidden="true">Ⅱ</span></button><div class="gallery-controls"><button class="previous" aria-label="Previous render" title="Previous render"><span aria-hidden="true">←</span></button><button class="next" aria-label="Next render" title="Next render"><span aria-hidden="true">→</span></button></div></div></div>
+  <div class="project-information reveal"><p class="project-description">${escapeHTML(projectDescription)}</p><dl class="metadata"><dt>SOFTWARE</dt><dd>${software}</dd></dl><dl class="metadata"><dt>TECHNIQUES</dt><dd>${techniques}</dd></dl></div>
   <section class="construction-notes reveal" aria-labelledby="${constructionId}"><h4 id="${constructionId}">CONSTRUCTION NOTES</h4><dl>${construction.map(note=>`<div><dt>${escapeHTML(note.label)}</dt><dd>${escapeHTML(note.text)}</dd></div>`).join('')}</dl></section>
-  <div class="project-pair"><figure class="reference reveal"><div class="media-label"><span>PHYSICAL REFERENCE</span><span>${n} / A</span></div>${media(project.reference,'REFERENCE IMAGE','')}<figcaption>${escapeHTML(project.reference?.caption || 'Physical reference')}${project.reference?.credit ? `<br>${escapeHTML(project.reference.credit)}` : ''}</figcaption></figure>
+  <div class="project-pair"><figure class="reference reveal"><div class="media-label"><span>PHYSICAL REFERENCE</span><span>${n} / A</span></div>${media({...project.reference,alt:localized.referenceAlt||project.reference?.alt},'REFERENCE IMAGE','')}<figcaption>${escapeHTML(localized.referenceCaption || project.reference?.caption || 'Physical reference')}${project.reference?.credit ? `<br>${escapeHTML(project.reference.credit)}` : ''}</figcaption></figure>
   <div class="viewer-wrap reveal"><div class="media-label"><span>DIGITAL FORM</span><span>${n} / B</span></div><div class="viewer-stage"><div class="viewer-empty"><img class="viewer-preview" src="${escapeHTML(preview)}" alt="" loading="lazy" decoding="async"><button class="load-model">LOAD 3D VIEWER</button><p class="viewer-message" role="status">${escapeHTML(modelMessage)}</p><div class="viewer-progress" hidden><span></span></div></div><button class="viewer-exit">Close fullscreen</button></div><div class="viewer-toolbar"><p class="viewer-instructions"><span class="mouse-instructions"><b>Rotate</b> Left-click + drag<br><b>Pan</b> Right-click + drag<br><b>Zoom</b> Mouse wheel</span><span class="touch-instructions"><b>Rotate</b> Drag with one finger<br><b>Pan</b> Drag with two fingers<br><b>Zoom</b> Pinch with two fingers</span></p><div class="viewer-actions"><button class="reset-view" disabled>Reset view</button><button class="fullscreen-view" disabled>Fullscreen</button></div></div></div></div>`;
   setupGallery(article, renders);
 
@@ -360,7 +371,7 @@ async function setupCollections() {
     const tab=document.createElement('button');
     tab.type='button';tab.id=`collection-${collection.id}`;tab.setAttribute('role','tab');
     tab.setAttribute('aria-controls',`projects-${collection.id}`);tab.setAttribute('aria-selected',String(index===0));
-    tab.tabIndex=index===0?0:-1;tab.textContent=collection.title.toUpperCase();
+    tab.tabIndex=index===0?0:-1;tab.textContent=(portfolioLanguage==='it'?(collection.titleIt||collection.title):collection.title).toUpperCase();
     return tab;
   }));
   $('#projects').replaceChildren(...collections.map((collection,index)=>{
@@ -397,12 +408,12 @@ async function setupCollections() {
 }
 async function init(){
   const footer=$('.footer');
-  if(footer){const link=document.createElement('a');link.href='admin.html';link.className='footer-admin';link.textContent='Gestisci portfolio';footer.append(link);}
+  if(footer){const link=document.createElement('a');link.href='admin.html';link.className='footer-admin';link.textContent=portfolioLanguage==='it'?'Gestisci portfolio':'Manage portfolio';footer.append(link);}
   if($('#projects')){
     await setupCollections();
   }
   if(document.body.dataset.page!=='index'){
-    try{const site=await readJSON('data/site.json');
+    try{const site=await readJSON(portfolioLanguage==='it'?'data/site.it.json':'data/site.json');
       if($('#biography'))$('#biography').innerHTML=site.biography.map(p=>`<p>${escapeHTML(p)}</p>`).join('');
       if($('#about-details'))$('#about-details').innerHTML=site.about.map(row=>`<div class="practice-row"><h3>${escapeHTML(row.title)}</h3>${row.items?`<ul class="practice-list">${row.items.map(item=>`<li>${escapeHTML(item)}</li>`).join('')}</ul>`:`<p>${safeURL(row.href)?`<a class="cta" href="${escapeHTML(row.href)}">${escapeHTML(row.text)}</a>`:escapeHTML(row.text)}</p>`}</div>`).join('');
       if($('#contact-list'))$('#contact-list').innerHTML=site.contact.map(item=>`<div class="contact-item"><span class="contact-label">${escapeHTML(item.label)}</span><span class="contact-value">${safeURL(item.href)?`<a href="${escapeHTML(item.href)}" ${/^https?:/.test(item.href)?'target="_blank" rel="noopener noreferrer"':''}>${escapeHTML(item.value)}</a>`:escapeHTML(item.value)}</span></div>`).join('');

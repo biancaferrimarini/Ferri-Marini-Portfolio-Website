@@ -89,5 +89,31 @@
     "alt": "Demonstration Mugler Blazer Laces with brooches interactive 3D preview",
     "cameraOrbit": "15deg 75deg 105%",
     "demo": false
+  },
+  "translationIt": {
+    "title": "Blazer scolpito",
+    "category": "Remake — Blazer strutturato con allacciatura Mugler",
+    "concept": "La precisione sartoriale diventa forma scultorea.",
+    "description": "Ricostruzione digitale di un blazer sartoriale Mugler, sviluppata sul contrasto tra struttura architettonica e linee che seguono il corpo. Le spalle allungate dialogano con la vita scolpita e definita da un’allacciatura laterale. Rever angolari, chiusura asimmetrica nascosta e tasche a pattina completano una silhouette costruita con attenzione alla precisione sartoriale e al controllo dei volumi.",
+    "software": [
+      "CLO3D"
+    ],
+    "techniques": [
+      "Modellistica digitale",
+      "Ricostruzione couture",
+      "Rendering",
+      "Sartoria",
+      "Dettagli con allacciatura"
+    ],
+    "referenceAlt": "Blazer sartoriale Mugler con allacciatura laterale",
+    "referenceCaption": "Blazer Mugler di riferimento per l’architettura delle spalle, la modellazione della vita e la costruzione del capo.",
+    "construction": {
+      "fit": "Vestibilità sartoriale aderente, vita definita e spalle angolari enfatizzate.",
+      "collar": "Rever a lancia e collo integrato, con una profonda scollatura a V.",
+      "pockets": "Due tasche strutturate con pattina, posizionate sui fianchi.",
+      "seams": "Pannelli puliti, impunture ridotte, allacciatura laterale e chiusura asimmetrica nascosta.",
+      "fabric": "Lana nera leggera da sartoria, ispirata al tropical wool, con texture fine e drappeggio strutturato.",
+      "volume": "Spalle importanti e appuntite in contrasto con la vita scolpita e il fondo leggermente svasato."
+    }
   }
 }

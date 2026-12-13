@@ -79,5 +79,30 @@
     "cameraOrbit": "15deg 75deg 105%",
     "demo": true,
     "message": "DEMO / 3D JEANS SHIRT"
+  },
+  "translationIt": {
+    "title": "Denim, reinterpretato",
+    "category": "Remake — Camicia trucker classica Calvin Klein Jeans",
+    "concept": "Un’icona quotidiana, ricostruita in forma digitale.",
+    "description": "Il denim segue il corpo in una silhouette aderente. Il colletto classico e le due tasche sul petto definiscono la costruzione, mentre impunture precise seguono le cuciture. Modellistica digitale e simulazione del tessuto restituiscono la struttura della reference fisica con volumi misurati.",
+    "software": [
+      "CLO3D",
+      "Blender"
+    ],
+    "techniques": [
+      "Modellistica digitale",
+      "Simulazione del tessuto",
+      "Rendering"
+    ],
+    "referenceAlt": "Modella con camicia in denim scuro Calvin Klein",
+    "referenceCaption": "Reference fisica — camicia in denim Calvin Klein",
+    "construction": {
+      "fit": "Aderente, modellata in vita.",
+      "collar": "Classico colletto a camicia.",
+      "pockets": "Due tasche applicate sul petto.",
+      "seams": "Cuciture di pannellatura definite e percorse da impunture precise.",
+      "fabric": "Denim dalla mano strutturata.",
+      "volume": "Agio controllato e linea vicina al corpo."
+    }
   }
 }

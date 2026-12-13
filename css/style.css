@@ -286,3 +286,55 @@
  .viewer-dialog-close{top:10px;right:10px}
  .viewer-modal-instructions{bottom:12px;left:12px;font-size:12px;line-height:1.8;padding:8px 10px}
 }
+
+/* Discover 3D workflow page and language selector */
+.language-switch{display:flex;align-items:center;gap:8px;margin-left:auto;margin-right:12px;color:#8189c5;font:500 10px/1 var(--body);letter-spacing:.16em}
+.language-switch button{min-width:24px;padding:8px 0;color:#d4d1cd;font:inherit;letter-spacing:inherit;opacity:.72}
+.language-switch button:hover,.language-switch button[aria-pressed="true"]{color:#c2d302;opacity:1}
+.portfolio-actions{display:flex;align-items:center;gap:10px}
+.cta-periwinkle{background:transparent;color:#aeb3ed!important;border-color:#8189c5!important}
+.cta-periwinkle:hover{background:#8189c51c;box-shadow:0 0 24px #8189c525}
+.discover-page{overflow:hidden}
+.discover-intro{min-height:70vh;padding:220px var(--gutter) 100px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;max-width:1280px;margin:0 auto}
+.discover-intro h1{font-size:clamp(64px,9vw,132px);line-height:.98;letter-spacing:-.05em;margin:28px 0}
+.discover-intro h1 em{color:#b9bbd6}
+.discover-lead{max-width:680px;color:#c5c1bd;font-size:clamp(18px,2vw,24px);line-height:1.75;margin:0 0 26px}
+.workflow-list{padding:10px var(--gutter) 100px;max-width:1740px;margin:0 auto}
+.workflow-step{display:grid;grid-template-columns:minmax(260px,.78fr) minmax(0,1.22fr);gap:clamp(38px,7vw,120px);align-items:center;padding:80px 0;border-top:1px solid var(--line)}
+.workflow-step-reverse .workflow-copy{order:2}
+.workflow-step-reverse .workflow-image{order:1}
+.workflow-index{color:var(--periwinkle);font-size:11px;letter-spacing:.18em;margin-bottom:26px}
+.workflow-copy h2{font-size:clamp(38px,4vw,62px);line-height:1.08;letter-spacing:-.035em;margin:0 0 28px}
+.workflow-copy h2 em{color:#b9bbd6}
+.workflow-copy p:not(.workflow-index){max-width:560px;color:#c4c0bc;font-size:15px;line-height:1.9;margin:0 0 18px}
+.workflow-image{margin:0;min-width:0}
+.workflow-image img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#202023}
+.workflow-image figcaption{padding-top:13px;color:var(--muted);font-size:11px;letter-spacing:.07em}
+.discover-contact{padding:115px var(--gutter) 145px;border-top:1px solid var(--line);background:linear-gradient(180deg,#141416 0%,#111 100%)}
+.discover-contact h2{font-size:clamp(48px,6.5vw,88px);line-height:1.03;letter-spacing:-.04em;margin:28px 0}
+.discover-contact h2 em{color:#b9bbd6}
+.discover-contact-intro{max-width:640px;color:#c4c0bc;font-size:16px;line-height:1.8}
+.discover-contact-list{margin-top:42px}
+.discover-contact-list .contact-item{max-width:760px}
+@media(min-width:1200px){.discover-intro{padding-left:0;padding-right:0}.workflow-list{padding-left:0;padding-right:0}.discover-contact{padding-left:max(var(--gutter),calc((100vw - 1740px)/2));padding-right:max(var(--gutter),calc((100vw - 1740px)/2))}}
+@media(max-width:900px){.portfolio-topline{flex-wrap:wrap}.portfolio-actions{margin-left:auto}.workflow-step{grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:36px}.discover-intro{min-height:62vh}}
+@media(max-width:600px){
+.language-switch{gap:5px;margin-right:6px;font-size:9px}
+.navigation{padding:0 14px}
+.portfolio-topline{display:grid;grid-template-columns:1fr auto;gap:22px}
+.portfolio-topline #portfolio-title{grid-column:1/-1;grid-row:1;text-align:center}
+.portfolio-signature{grid-column:1;grid-row:2}
+.portfolio-actions{grid-column:2;grid-row:2;display:grid;gap:8px}
+.portfolio-actions .cta{font-size:11px;min-height:40px;padding:9px 13px;white-space:nowrap}
+.workflow-list{padding:0 var(--gutter) 65px}
+.workflow-step{grid-template-columns:1fr;gap:25px;padding:55px 0}
+.workflow-step .workflow-copy,.workflow-step-reverse .workflow-copy{order:1}
+.workflow-step .workflow-image,.workflow-step-reverse .workflow-image{order:2}
+.workflow-copy h2{font-size:clamp(34px,10vw,48px);margin-bottom:20px}
+.workflow-copy p:not(.workflow-index){font-size:14px;line-height:1.8}
+.workflow-image img{aspect-ratio:3/2}
+.discover-intro{min-height:64vh;padding:180px var(--gutter) 75px}
+.discover-intro h1{font-size:clamp(58px,15vw,86px)}
+.discover-lead{font-size:17px}
+.discover-contact{padding:75px var(--gutter) 95px}
+}

@@ -1,0 +1,55 @@
+{
+  "biography": [
+    "Bianca Ferri Marini è CEO e fondatrice di Moirai 3, una piattaforma SaaS web-based che permette a designer, brand, studenti e retailer di creare capi 3D personalizzati e di esportare schede tecniche di moda 3D pronte per la produzione, a partire da modelli predefiniti e senza richiedere competenze 3D.",
+    "Ha studiato all’Accademia Italiana di Arte, Moda e Design a Roma e ha oltre 7 anni di esperienza in sartoria e costume e più di 5 anni nella progettazione di abbigliamento digitale e 3D. Il suo lavoro unisce direzione creativa e styling alla tecnologia 3D."
+  ],
+  "about": [
+    {
+      "title": "Percorso",
+      "text": "Accademia Italiana di Arte, Moda e Design, Roma. Oltre 7 anni in sartoria e costume e più di 5 anni nel design di abbigliamento digitale e 3D."
+    },
+    {
+      "title": "Software e competenze",
+      "text": "CLO3D · Modellistica digitale · Simulazione dei tessuti · Texturing · Rendering · Sartoria · Modellistica"
+    },
+    {
+      "title": "Mostre",
+      "items": [
+        "Finalista e primo premio, Dubai Expo 2020 (progetto di moda 3D e gaming)",
+        "Fashion designer ad Altaroma, Rome Fashion Week",
+        "Phygital designer a Digital Fashion Week, New York e Parigi"
+      ]
+    },
+    {
+      "title": "Collaborazioni",
+      "items": [
+        "Designer e stylist per Eyelet Milano, brand di abbigliamento",
+        "Costumista per le serie Netflix I Medici: Masters of Florence e Leonardo",
+        "Moirai 3 fa parte del programma NVIDIA Inception (2025–2026)",
+        "Moirai 3 è partner ufficiale di VMOD, la principale libreria di tessuti digitali della Corea del Sud."
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "label": "Email",
+      "value": "biancaferrimarini@gmail.com",
+      "href": "mailto:biancaferrimarini@gmail.com"
+    },
+    {
+      "label": "Sito web",
+      "value": "biancaferrimarini.site",
+      "href": "https://biancaferrimarini.site/"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "Bianca Ferri Marini Profile",
+      "href": "https://www.linkedin.com/in/bianca-luna-ferri-marini-55b4a0160/?locale=it"
+    },
+    {
+      "label": "Instagram",
+      "value": "Bianca Ferri Marini Profile",
+      "href": "https://www.instagram.com/ferri.marini/"
+    }
+  ]
+}

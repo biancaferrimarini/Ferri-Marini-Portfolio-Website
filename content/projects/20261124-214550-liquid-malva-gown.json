@@ -74,5 +74,33 @@
     "alt": "Demonstration Night gown with brooches interactive 3D preview",
     "cameraOrbit": "15deg 75deg 105%",
     "demo": false
+  },
+  "translationIt": {
+    "title": "Abito malva fluido",
+    "category": "Remake — Abito da sera Armani Privé SS25",
+    "concept": "Una silhouette da sera scolpita tra luminosità, essenzialità e dettagli preziosi.",
+    "description": "Remake digitale di un abito da sera Armani Privé SS25, reinterpretato attraverso una costruzione essenziale e una superficie raffinata. Il raso color malva crea un effetto fluido, modellato da una silhouette aderente, uno scollo asimmetrico e morbide pieghe dal busto alla vita. Anche le spille gioiello sono state ricostruite in 3D, combinando lo sviluppo in CLO3D con modellazione assistita dall’intelligenza artificiale.",
+    "software": [
+      "CLO3D",
+      "Modellazione 3D assistita dall’AI"
+    ],
+    "techniques": [
+      "Modellistica digitale",
+      "Ricostruzione couture",
+      "Rendering",
+      "Ricostruzione dell’etichetta",
+      "Sviluppo dei materiali e delle texture",
+      "Ricostruzione 3D degli ornamenti"
+    ],
+    "referenceAlt": "Abito color malva Armani Privé, immagine di riferimento",
+    "referenceCaption": "Ispirato alle immagini di passerella Armani Privé SS25.",
+    "construction": {
+      "fit": "Aderente su busto, vita e fianchi, con una linea lunga che si apre leggermente verso l’orlo.",
+      "collar": "Scollatura asimmetrica monospalla, definita da una linea diagonale netta e scultorea.",
+      "pockets": "Non presenti.",
+      "seams": "Costruzione pulita con cuciture poco visibili e zip laterale sinistra nascosta.",
+      "fabric": "Raso lucido dall’effetto fluido, scelto per esaltare la tonalità malva e il movimento della silhouette.",
+      "volume": "Volumi controllati e aderenti, con una lieve apertura al fondo e morbide pieghe che modellano busto e vita."
+    }
   }
 }
