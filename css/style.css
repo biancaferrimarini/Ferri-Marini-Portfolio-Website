@@ -287,13 +287,10 @@
  .viewer-modal-instructions{bottom:12px;left:12px;font-size:12px;line-height:1.8;padding:8px 10px}
 }
 
-/* Discover 3D workflow page and language selector */
-.language-switch{display:flex;align-items:center;gap:8px;margin-left:auto;margin-right:12px;color:#8189c5;font:500 10px/1 var(--body);letter-spacing:.16em}
-.language-switch button{min-width:24px;padding:8px 0;color:#d4d1cd;font:inherit;letter-spacing:inherit;opacity:.72}
-.language-switch button:hover,.language-switch button[aria-pressed="true"]{color:#c2d302;opacity:1}
+/* Discover 3D workflow page */
 .portfolio-actions{display:flex;align-items:center;gap:10px}
-.cta-periwinkle{background:transparent;color:#aeb3ed!important;border-color:#8189c5!important}
-.cta-periwinkle:hover{background:#8189c51c;box-shadow:0 0 24px #8189c525}
+.cta-periwinkle{background:var(--periwinkle);color:#111111!important;border-color:var(--periwinkle)!important}
+.cta-periwinkle:hover{background:#a2a8d7;box-shadow:0 0 24px #8189c525}
 .discover-page{overflow:hidden}
 .discover-intro{min-height:70vh;padding:220px var(--gutter) 100px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;max-width:1280px;margin:0 auto}
 .discover-intro h1{font-size:clamp(64px,9vw,132px);line-height:.98;letter-spacing:-.05em;margin:28px 0}
@@ -319,8 +316,6 @@
 @media(min-width:1200px){.discover-intro{padding-left:0;padding-right:0}.workflow-list{padding-left:0;padding-right:0}.discover-contact{padding-left:max(var(--gutter),calc((100vw - 1740px)/2));padding-right:max(var(--gutter),calc((100vw - 1740px)/2))}}
 @media(max-width:900px){.portfolio-topline{flex-wrap:wrap}.portfolio-actions{margin-left:auto}.workflow-step{grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:36px}.discover-intro{min-height:62vh}}
 @media(max-width:600px){
-.language-switch{gap:5px;margin-right:6px;font-size:9px}
-.navigation{padding:0 14px}
 .portfolio-topline{display:grid;grid-template-columns:1fr auto;gap:22px}
 .portfolio-topline #portfolio-title{grid-column:1/-1;grid-row:1;text-align:center}
 .portfolio-signature{grid-column:1;grid-row:2}

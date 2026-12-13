@@ -63,29 +63,5 @@
     "alt": "Demonstration Pleated Pants interactive 3D preview",
     "cameraOrbit": "15deg 75deg 105%",
     "demo": true
-  },
-  "translationIt": {
-    "title": "Pieghe e pantaloni",
-    "category": "Remake — Pantaloni plissettati Neiman Marcus",
-    "concept": "La sartoria strutturata incontra il movimento fluido.",
-    "description": "Ricostruzione digitale dei pantaloni plissettati Neiman Marcus, in equilibrio tra struttura sartoriale e drappeggio morbido. Vita alta, pieghe frontali scultoree e gamba affusolata sono sviluppate in CLO3D con un materiale effetto crêpe azzurro pastello, scelto per valorizzare texture, luminosità e movimento naturale del tessuto.",
-    "software": [
-      "CLO3D"
-    ],
-    "techniques": [
-      "Sartoria",
-      "Texturing",
-      "Rendering"
-    ],
-    "referenceAlt": "Modella con pantaloni plissettati Neiman Marcus",
-    "referenceCaption": "Pantaloni Neiman Marcus usati come riferimento per la ricostruzione del cartamodello, lo studio della silhouette e l’interpretazione del tessuto.",
-    "construction": {
-      "fit": "Vita alta e costruzione sartoriale, con volume sui fianchi e gamba morbida che si restringe verso il fondo.",
-      "collar": "Non applicabile — cinturino strutturato a vita alta.",
-      "pockets": "Tasche laterali oblique integrate nella parte alta, seguendo il ritmo delle pieghe.",
-      "seams": "Cuciture pulite e discrete, con impunture minime e definizione sottile dei pannelli.",
-      "fabric": "Crêpe chambray effetto seta azzurro pastello, con trama fine, lieve luminosità e drappeggio fluido.",
-      "volume": "Pieghe profonde creano volume controllato sulla parte alta della gamba e accompagnano una linea allungata e affusolata."
-    }
   }
 }

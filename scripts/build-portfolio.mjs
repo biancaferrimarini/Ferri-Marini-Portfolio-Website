@@ -66,7 +66,7 @@ export async function buildPortfolio(root) {
       await Promise.all(assets.map(checkAsset));
       entries.push(entry);
     }
-    published.push({id:collection.id,title:collection.title,titleIt:collection.titleIt||'',projects:entries});
+    published.push({id:collection.id,title:collection.title,projects:entries});
   }
   return {collections:published};
 }
@@ -79,7 +79,6 @@ export async function run(root, dataOnly=false) {
   if(!dataOnly){
     for(const file of ['index.html','about.html','contact.html','discover-3d.html','admin.html','.nojekyll','css','js','assets'])await cp(path.join(root,file),path.join(output,file),{recursive:true});
     await cp(path.join(root,'data/site.json'),path.join(output,'data/site.json'));
-    await cp(path.join(root,'data/site.it.json'),path.join(output,'data/site.it.json'));
   }
   await writeFile(path.join(output,'data/portfolio.json'),JSON.stringify(data,null,2)+'\n');
   console.log(`Portfolio built: ${data.collections.length} collections, ${data.collections.reduce((sum,c)=>sum+c.projects.length,0)} published projects.`);

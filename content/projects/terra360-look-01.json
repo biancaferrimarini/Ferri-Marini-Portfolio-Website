@@ -79,32 +79,5 @@
     "cameraOrbit": "15deg 75deg 105%",
     "demo": true,
     "message": "DEMO / 3D Shirt and Leather Skirt"
-  },
-  "translationIt": {
-    "title": "Look bustier e gonna decorata",
-    "category": "Design originale — Collezione Terra 360",
-    "concept": "Una silhouette scolpita tra morbidezza, essenzialità e dettagli ornamentali.",
-    "description": "Look originale sviluppato per la collezione Terra 360, costruito sul contrasto tra forma strutturata e volumi morbidi. La camicia in popeline di cotone accompagna una gonna bustier in similpelle bordeaux scuro, aderente su vita e busto e più ampia sul fondo. Guanti lucidi allungano la linea, mentre una cravatta in cotone ricamata e impreziosita diventa il punto focale.",
-    "software": [
-      "CLO3D"
-    ],
-    "techniques": [
-      "Modellistica digitale",
-      "Simulazione del tessuto",
-      "Rendering",
-      "Sartoria",
-      "Impostazione dei materiali",
-      "Sviluppo dei dettagli decorativi"
-    ],
-    "referenceAlt": "Reference fisica del look bustier e gonna decorata",
-    "referenceCaption": "Capo fisico in arrivo",
-    "construction": {
-      "fit": "La camicia ha una linea morbida che crea volume leggero sul busto. La gonna bustier aderisce su vita e parte alta e si apre in una forma più ampia.",
-      "collar": "Colletto piccolo da camicia con cravatta in cotone come elemento decorativo centrale.",
-      "pockets": "Non presenti.",
-      "seams": "Pannelli verticali strutturano la gonna; cuciture della camicia e degli accessori pulite e discrete.",
-      "fabric": "Popeline di cotone, similpelle bordeaux lucida e cravatta in cotone arricchita da dettagli decorativi.",
-      "volume": "Volume leggero sulla camicia e struttura più contenuta nella gonna, che si amplia gradualmente dal bustier."
-    }
   }
 }

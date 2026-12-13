@@ -71,31 +71,5 @@
     "cameraOrbit": "15deg 75deg 105%",
     "demo": true,
     "message": "DEMO / 3D BAT DRESS"
-  },
-  "translationIt": {
-    "title": "Abito cut-away con maniche a pipistrello",
-    "category": "Design originale — Collezione Terra 360",
-    "concept": "Una silhouette netta ammorbidita da strati, contrasti materici e sperimentazione sostenibile.",
-    "description": "Look originale per la collezione Terra 360, progettato attorno a una silhouette scolpita e a una costruzione cut-away a strati. L’abito esterno, in materiale effetto scuba, segue il corpo con maniche lunghe, collo alto e spalle dalle linee alate. Un’apertura diagonale sul fianco sinistro rivela una gonna sottostante in bio-pelle traslucida, collegando il capo alla ricerca della collezione su sostenibilità e sperimentazione dei materiali.",
-    "software": [
-      "CLO3D"
-    ],
-    "techniques": [
-      "Modellistica digitale",
-      "Simulazione del tessuto",
-      "Rendering",
-      "Interpretazione di materiali sostenibili",
-      "Costruzione cut-away"
-    ],
-    "referenceAlt": "Reference fisica dell’abito cut-away",
-    "referenceCaption": "Capo fisico in arrivo",
-    "construction": {
-      "fit": "Aderente e allungato, con una gonna sottostante dalla linea a matita.",
-      "collar": "Collo alto aderente, essenziale e coerente con la linea slanciata del capo.",
-      "pockets": "Non presenti.",
-      "seams": "Linee sagomate e apertura asimmetrica dal fianco sinistro verso il basso; impunture ridotte.",
-      "fabric": "Materiale esterno effetto scuba, liscio e compatto, con strato sottostante in bio-pelle traslucida ispirata alla sperimentazione naturale.",
-      "volume": "Linea asciutta che segue il corpo e mette in risalto le spalle scultoree; l’apertura a strati aggiunge profondità."
-    }
   }
 }

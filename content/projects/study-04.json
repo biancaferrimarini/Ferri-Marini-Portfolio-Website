@@ -82,34 +82,5 @@
     "alt": "Demonstration Fur Coat, interactive 3D preview",
     "cameraOrbit": "15deg 75deg 105%",
     "demo": true
-  },
-  "translationIt": {
-    "title": "Wild, ricostruito",
-    "category": "Remake — Cappotto animalier “Animal Fur” Desigual",
-    "concept": "Un capospalla espressivo, ricostruito attraverso texture, superficie e silhouette.",
-    "description": "Remake digitale del cappotto “Animal Fur” di Desigual, sviluppato con attenzione alla resa della superficie e all’interpretazione dei materiali. Il motivo ispirato al pelo animale è stato ricreato manualmente per avvicinarsi alle immagini della campagna, mentre texture, lunghezza del pelo e finitura sono state calibrate per una resa più fedele. Anche i bottoni frontali sono stati modellati separatamente in 3D.",
-    "software": [
-      "CLO3D",
-      "Blender"
-    ],
-    "techniques": [
-      "Modellistica digitale",
-      "Simulazione del tessuto",
-      "Ricostruzione del capo",
-      "Sviluppo del materiale effetto pelliccia",
-      "Texturing personalizzato",
-      "Modellazione dei bottoni",
-      "Rendering"
-    ],
-    "referenceAlt": "Cappotto Desigual effetto cavallino, immagine di riferimento",
-    "referenceCaption": "Reference fisica basata sulle immagini della campagna e del prodotto Desigual.",
-    "construction": {
-      "fit": "Linea dritta e allungata, vicina al corpo ma con proporzioni strutturate da capospalla.",
-      "collar": "Collo arrotondato e pulito, coerente con l’aspetto sartoriale del cappotto.",
-      "pockets": "Tasche visibili nella versione renderizzata, integrate in un fronte essenziale.",
-      "seams": "Linee costruttive discrete; chiusura, collo e cuciture strutturali mantengono impunture molto sottili.",
-      "fabric": "Superficie ispirata alla pelliccia sintetica con motivo animalier ricreato e texture rifinita manualmente.",
-      "volume": "Volume allungato e moderatamente strutturato, in contrasto con la morbidezza della superficie."
-    }
   }
 }

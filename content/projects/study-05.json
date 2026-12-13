@@ -72,31 +72,5 @@
     "alt": "Demonstration Long Pleated Skirt, interactive 3D preview",
     "cameraOrbit": "15deg 75deg 105%",
     "demo": true
-  },
-  "translationIt": {
-    "title": "Gonna midnight, reinterpretata",
-    "category": "Remake — Gonna plissettata Tommy Hilfiger",
-    "concept": "Una silhouette fluida definita da contrasto, ritmo e movimento.",
-    "description": "Remake digitale di una gonna plissettata Tommy Hilfiger, sviluppato in CLO3D con attenzione alla pulizia costruttiva e al comportamento del materiale. La vita alta e le pieghe strutturate giocano sul contrasto cromatico tra il blu notte esterno e il verde vivo dell’interno. Anche l’etichetta è stata ricostruita per completare il realismo del capo.",
-    "software": [
-      "CLO3D"
-    ],
-    "techniques": [
-      "Modellistica digitale",
-      "Simulazione del tessuto",
-      "Costruzione delle pieghe",
-      "Ricostruzione dell’etichetta",
-      "Rendering"
-    ],
-    "referenceAlt": "Gonna plissettata blu e verde Tommy Hilfiger, reference",
-    "referenceCaption": "Ispirata alle immagini di prodotto Tommy Hilfiger.",
-    "construction": {
-      "fit": "Vita alta e pulita, con una linea che si apre nella parte plissettata.",
-      "collar": "Non applicabile.",
-      "pockets": "Tasche non presenti; la costruzione mantiene il fronte continuo.",
-      "seams": "Impunture minime, concentrate sul cinturino; linee di cucitura discrete.",
-      "fabric": "Crêpe effetto seta con drappeggio morbido e struttura controllata, che valorizza il contrasto tra blu notte e verde.",
-      "volume": "Volume contenuto in vita e più ampio nel corpo plissettato, per un movimento fluido e una silhouette equilibrata."
-    }
   }
 }

@@ -72,58 +72,6 @@ content:
       - name: description
         label: Descrizione
         type: text
-      - name: translationIt
-        label: Traduzione italiana (facoltativa)
-        type: object
-        fields:
-          - name: title
-            label: Titolo in italiano
-            type: string
-          - name: category
-            label: Riferimento in italiano
-            type: string
-          - name: concept
-            label: Frase concettuale in italiano
-            type: string
-          - name: description
-            label: Descrizione in italiano
-            type: text
-          - name: software
-            label: Software in italiano
-            type: string
-            list: true
-          - name: techniques
-            label: Tecniche in italiano
-            type: string
-            list: true
-          - name: referenceAlt
-            label: Testo accessibile della reference in italiano
-            type: string
-          - name: referenceCaption
-            label: Didascalia reference in italiano
-            type: string
-          - name: construction
-            label: Construction notes in italiano
-            type: object
-            fields:
-              - name: fit
-                label: Vestibilità
-                type: text
-              - name: collar
-                label: Collo e scollatura
-                type: text
-              - name: pockets
-                label: Tasche
-                type: text
-              - name: seams
-                label: Cuciture e impunture
-                type: text
-              - name: fabric
-                label: Tessuto
-                type: text
-              - name: volume
-                label: Volumi
-                type: text
       - name: software
         label: Software
         type: string
@@ -296,9 +244,6 @@ content:
         label: Nome della collezione
         type: string
         required: true
-      - name: titleIt
-        label: Nome della collezione in italiano
-        type: string
       - name: order
         label: Posizione nel selettore
         type: number

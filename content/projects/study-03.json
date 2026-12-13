@@ -68,31 +68,5 @@
     "alt": "Demonstration Pleated Skirt interactive 3D preview",
     "cameraOrbit": "15deg 75deg 105%",
     "demo": true
-  },
-  "translationIt": {
-    "title": "Pieghe in movimento",
-    "category": "Remake — Gonna da tennis plissettata Tommy Jeans",
-    "concept": "Un classico da campo, reinterpretato in chiave digitale.",
-    "description": "Ricostruzione digitale di una gonna plissettata ispirata al tennis di Tommy Jeans, dove dettagli sportivi incontrano una costruzione precisa. Il modello sviluppato in CLO3D presenta un elastico in vita con logo, uno sprone aderente e pieghe regolari. Il tessuto effetto popeline di cotone bianco bilancia leggerezza, struttura e movimento naturale.",
-    "software": [
-      "CLO3D"
-    ],
-    "techniques": [
-      "Modellistica digitale",
-      "Simulazione del tessuto",
-      "Progettazione grafica del logo",
-      "Sviluppo dell’elastico in vita",
-      "Rendering in CLO3D"
-    ],
-    "referenceAlt": "Reference della gonna plissettata Tommy Jeans",
-    "referenceCaption": "Reference fisica",
-    "construction": {
-      "fit": "Aderente in vita e sui fianchi, poi svasata in una silhouette corta.",
-      "collar": "Non applicabile — elastico largo con righe blu navy.",
-      "pockets": "Tasche non visibili, per mantenere una linea pulita.",
-      "seams": "Cucitura essenziale tra sprone e pieghe, impunture discrete e orlo rifinito.",
-      "fabric": "Tessuto effetto popeline di cotone bianco, con trama fine e mano compatta.",
-      "volume": "Pieghe regolari e strutturate creano ritmo e una forma delicatamente svasata."
-    }
   }
 }
